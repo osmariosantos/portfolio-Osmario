@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <!-- Arquivo: index.html
+       Descrição: estrutura principal do portfólio. Use `style.css` para o design system.
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Osmario Desenvolvedor Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Estilos principais: variáveis e componentes no arquivo style.css -->
+  <link rel="stylesheet" href="style.css">
+ </head>
+<body>
+  <!-- Hero / Cabeçalho principal -->
+  <header class="container hero">
+    <h1>Osmario Desenvolvedor Web</h1>
+    <p class="lead">Construo interfaces web simples, acessíveis e focadas em resultado. Em transição de carreira para desenvolvimento front-end.</p>
+    <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+  </header>
+
+  <section class="container biography-card" aria-label="Trajetória profissional">
+    <h2>Osmario: Profissional Multidisciplinar</h2>
+    <p>Osmario, 34 anos, brasileiro, desenvolveu ao longo de 15 anos uma trajetória sólida, combinando vivência prática e formação técnica contínua.</p>
+    <p>Iniciou sua jornada no comércio, com experiência em açougues e supermercados, e consolidou grande expertise em vendas diretas, relacionamento com clientes e negociação. Aprimorou ainda mais esses conhecimentos como Técnico de Vendas e em estratégias de Marketing Digital.</p>
+    <p>Na área de tecnologia, domina Informática, Hardware, HTML5, CSS3 e JavaScript, além de trabalhar com Automação e Inteligência Artificial. Atualmente cursa Engenharia de Software, ampliando ainda mais sua capacidade de entregar soluções completas e alinhadas às necessidades do mercado.</p>
+    <p>É um profissional focado, versátil e sempre atualizado, pronto para contribuir com resultados consistentes em diferentes áreas.</p>
+  </section>
+
+  <!-- Conteúdo principal -->
+  <main class="container">
+    <!-- Seção: Sobre -->
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>Sou um desenvolvedor iniciante em transição de carreira, motivado por criar experiências web claras e funcionais. Busco oportunidades para aprender, colaborar e entregar valor através de boas práticas front-end.</p>
+    </section>
+
+    <!-- Seção: Habilidades (lista visual) -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Orientação</li>
+        <li>Marketing digital</li>
+        <li>Técnico de vendas</li>
+        <li>Técnico de informática</li>
+        <li>Automação de AI</li>
+        <li>Engenharia de Software em andamento</li>
+        <li><a class="link" href="fotos.html">Ver certificados</a></li>
+      </ul>
+    </section>
+
+    <!-- Seção: Projetos (cards) -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>Portfólio</h3>
+          <p>Este próprio site — um portfólio que apresenta projetos, habilidades e contato.</p>
+          <p class="tech">HTML • CSS • JavaScript • Orientação • Marketing digital • Automação de AI •Técnico de informática •  Engenharia de Software em andamento</p>
+          <p><a class="link" href="#">Repositório</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção: Contato (links diretos; sem formulário) -->
+    <section id="contato">
+      <h2>Vamos conversar</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="afiliadoemhotmart@gmail.com">afiliadoemhotmart@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/osmario-engenheiro-de-software-832b18162/" target="_blank" rel="noopener">linkedin.com/in/osmario</a></li>
+        <li>WhatsApp: <a href="https://wa.me/5573988252124" target="_blank" rel="noopener">+55 73 98825-2124</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© 2026 Osmario</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('li').forEach((li) => {
+      if (!li.classList.contains('list-item')) {
+        li.classList.add('list-item');
+      }
+    });
+  </script>
+</body>
+</html>
